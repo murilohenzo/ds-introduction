@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Artefatos reproduzíveis (gerados por `python -m titanic.train`)
+models/
+reports/submission.csv
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

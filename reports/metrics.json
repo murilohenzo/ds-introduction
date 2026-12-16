@@ -1,0 +1,219 @@
+{
+  "modelo_escolhido": "Random Forest",
+  "hiperparametros": {
+    "Baseline (classe majoritária)": {},
+    "Naive Bayes": {},
+    "Regressão Logística": {
+      "classifier__alpha": 10
+    },
+    "KNN": {
+      "classifier__n_neighbors": 11
+    },
+    "Árvore de Decisão": {
+      "classifier__max_depth": 3,
+      "classifier__min_samples_leaf": 30
+    },
+    "SVM (RBF)": {
+      "classifier__estimator__C": 1,
+      "classifier__estimator__gamma": 0.01
+    },
+    "Random Forest": {
+      "classifier__min_samples_leaf": 3
+    },
+    "Gradient Boosting": {
+      "classifier__max_depth": 3,
+      "classifier__n_estimators": 50
+    }
+  },
+  "validacao_cruzada": {
+    "Random Forest": {
+      "roc_auc": 0.8575,
+      "roc_auc_dp": 0.031,
+      "acuracia": 0.8122,
+      "precisao": 0.8037,
+      "recall": 0.6786,
+      "f1": 0.733,
+      "brier": 0.1396,
+      "roc_auc_treino": 0.9489
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.8505,
+      "roc_auc_dp": 0.0314,
+      "acuracia": 0.8151,
+      "precisao": 0.8092,
+      "recall": 0.6836,
+      "f1": 0.7381,
+      "brier": 0.1396,
+      "roc_auc_treino": 0.9062
+    },
+    "Regressão Logística": {
+      "roc_auc": 0.8464,
+      "roc_auc_dp": 0.0353,
+      "acuracia": 0.7958,
+      "precisao": 0.7629,
+      "recall": 0.687,
+      "f1": 0.7202,
+      "brier": 0.1463,
+      "roc_auc_treino": 0.8561
+    },
+    "SVM (RBF)": {
+      "roc_auc": 0.8401,
+      "roc_auc_dp": 0.038,
+      "acuracia": 0.7926,
+      "precisao": 0.7589,
+      "recall": 0.6785,
+      "f1": 0.7137,
+      "brier": 0.1496,
+      "roc_auc_treino": 0.8636
+    },
+    "KNN": {
+      "roc_auc": 0.8383,
+      "roc_auc_dp": 0.0351,
+      "acuracia": 0.7929,
+      "precisao": 0.7543,
+      "recall": 0.6919,
+      "f1": 0.7181,
+      "brier": 0.1507,
+      "roc_auc_treino": 0.8914
+    },
+    "Árvore de Decisão": {
+      "roc_auc": 0.8353,
+      "roc_auc_dp": 0.0315,
+      "acuracia": 0.7993,
+      "precisao": 0.8133,
+      "recall": 0.6326,
+      "f1": 0.7057,
+      "brier": 0.1457,
+      "roc_auc_treino": 0.8658
+    },
+    "Naive Bayes": {
+      "roc_auc": 0.8252,
+      "roc_auc_dp": 0.0312,
+      "acuracia": 0.7862,
+      "precisao": 0.7368,
+      "recall": 0.6937,
+      "f1": 0.7132,
+      "brier": 0.1669,
+      "roc_auc_treino": 0.8362
+    },
+    "Baseline (classe majoritária)": {
+      "roc_auc": 0.5,
+      "roc_auc_dp": 0.0,
+      "acuracia": 0.6164,
+      "precisao": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "brier": 0.3836,
+      "roc_auc_treino": 0.5
+    }
+  },
+  "diferenca_para_o_escolhido": {
+    "Gradient Boosting": {
+      "diferenca_auc": 0.007,
+      "ic_inferior": -0.0079,
+      "ic_superior": 0.0219,
+      "conclusiva": false,
+      "conclusiva_ajustada": false
+    },
+    "Regressão Logística": {
+      "diferenca_auc": 0.0111,
+      "ic_inferior": -0.0115,
+      "ic_superior": 0.0337,
+      "conclusiva": false,
+      "conclusiva_ajustada": false
+    },
+    "SVM (RBF)": {
+      "diferenca_auc": 0.0174,
+      "ic_inferior": -0.0054,
+      "ic_superior": 0.0402,
+      "conclusiva": false,
+      "conclusiva_ajustada": false
+    },
+    "KNN": {
+      "diferenca_auc": 0.0192,
+      "ic_inferior": 0.0018,
+      "ic_superior": 0.0365,
+      "conclusiva": true,
+      "conclusiva_ajustada": false
+    },
+    "Árvore de Decisão": {
+      "diferenca_auc": 0.0222,
+      "ic_inferior": 0.001,
+      "ic_superior": 0.0434,
+      "conclusiva": true,
+      "conclusiva_ajustada": false
+    },
+    "Naive Bayes": {
+      "diferenca_auc": 0.0323,
+      "ic_inferior": 0.0042,
+      "ic_superior": 0.0604,
+      "conclusiva": true,
+      "conclusiva_ajustada": false
+    },
+    "Baseline (classe majoritária)": {
+      "diferenca_auc": 0.3575,
+      "ic_inferior": 0.3231,
+      "ic_superior": 0.3919,
+      "conclusiva": true,
+      "conclusiva_ajustada": true
+    }
+  },
+  "teste": {
+    "Baseline (classe majoritária)": {
+      "acuracia": 0.6157,
+      "precisao": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5
+    },
+    "Naive Bayes": {
+      "acuracia": 0.7761,
+      "precisao": 0.6838,
+      "recall": 0.7767,
+      "f1": 0.7273,
+      "roc_auc": 0.8313
+    },
+    "Regressão Logística": {
+      "acuracia": 0.791,
+      "precisao": 0.7327,
+      "recall": 0.7184,
+      "f1": 0.7255,
+      "roc_auc": 0.8555
+    },
+    "KNN": {
+      "acuracia": 0.7985,
+      "precisao": 0.7379,
+      "recall": 0.7379,
+      "f1": 0.7379,
+      "roc_auc": 0.8547
+    },
+    "Árvore de Decisão": {
+      "acuracia": 0.8172,
+      "precisao": 0.8553,
+      "recall": 0.6311,
+      "f1": 0.7263,
+      "roc_auc": 0.8681
+    },
+    "SVM (RBF)": {
+      "acuracia": 0.7836,
+      "precisao": 0.7143,
+      "recall": 0.7282,
+      "f1": 0.7212,
+      "roc_auc": 0.8592
+    },
+    "Random Forest": {
+      "acuracia": 0.8246,
+      "precisao": 0.7857,
+      "recall": 0.7476,
+      "f1": 0.7662,
+      "roc_auc": 0.8941
+    },
+    "Gradient Boosting": {
+      "acuracia": 0.8358,
+      "precisao": 0.8471,
+      "recall": 0.699,
+      "f1": 0.766,
+      "roc_auc": 0.8953
+    }
+  }
+}
