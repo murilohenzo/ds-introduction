@@ -1,0 +1,5 @@
+* text=auto
+*.png binary
+*.ipynb text eol=lf
+# Dados brutos: preservar os bytes originais
+data/raw/** -text
